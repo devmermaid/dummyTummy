@@ -15,5 +15,8 @@ public class arrayList1 {
         //set: set value of ele for requested index
         list.set(2,4);//This will change index 2=4
         System.out.println("After set: "+list);
+        //remove
+        list.remove(1);//Remove ele from requested index
+        System.out.println("After remove: "+ list);
     }
 }
