@@ -10,7 +10,7 @@ public class arrayList1 {
         list.add(2);
         list.add(3);
         System.out.println("After add: "+list);
-        //get element: printing ele from requested index
+        //get element: printing element from requested index
         System.out.println("Printing element from requested index: "+list.get(2));
         //set: set value of ele for requested index
         list.set(2,4);//This will change index 2=4
