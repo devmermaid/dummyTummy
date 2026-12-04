@@ -13,7 +13,7 @@ public class avgArray
         }
         System.out.println("Sum: "+sum);
         System.out.println("Count: "+count);
-        double avg=(double)sum/count;
+        double avg=(double)sum/count; //Type casting in java
         System.out.println("Average: "+avg);
     }
 }
