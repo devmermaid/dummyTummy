@@ -49,9 +49,9 @@ public class arrSort
     static void main() {
         //1
         display(new int[]{1,3,5});
-
+//2
         int[] arr1={7,3,4,6};
-        //2
+
         if(sort(arr1)==0)
         {
             System.out.println("Sorted");
