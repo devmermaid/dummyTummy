@@ -21,8 +21,12 @@ public class countDup
             }
 
             if (count > 1) {                    // the only new line
-                System.out.print(arr[i] + " ");
+                System.out.println(arr[i] + " ");
                 found = true;
+            }
+            if(count<=1)
+            {
+                System.out.println("Exact one ele: "+arr[i]);// unique ele or no duplicates
             }
         }
 
@@ -32,6 +36,6 @@ public class countDup
     }
 
     static void main() {
-        printDuplicates(new int[]{1, 2, 3, 2, 1, 4, 2});   // 1 2
+        printDuplicates(new int[]{1, 2, 3, 2, 1, 4, 2, 5});   // 1 2
     }
 }
