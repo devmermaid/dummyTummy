@@ -31,7 +31,7 @@ public class countDup
         }
     }
 
-    public static void main(String[] args) {
+    static void main() {
         printDuplicates(new int[]{1, 2, 3, 2, 1, 4, 2});   // 1 2
     }
 }
