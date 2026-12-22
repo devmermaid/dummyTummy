@@ -11,14 +11,14 @@ public class frqArr
         {
             if(visited[i])
             {
-                continue;
+                continue; //already counted
             }
             int count=1;
             for(int j=i+1;j<n;j++)
             {
                 if(arr[j]==arr[i])
                 {
-                    visited[j]=true;
+                    visited[j]=true; //game changer: This checks if the last element has been checked before not
                     count++;
                 }
             }
