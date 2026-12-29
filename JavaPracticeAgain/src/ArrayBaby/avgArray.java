@@ -1,5 +1,5 @@
 package ArrayBaby;
-
+//find avg of arr
 public class avgArray
 {
     static void main() {
