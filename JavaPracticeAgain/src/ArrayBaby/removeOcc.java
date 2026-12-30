@@ -1,5 +1,5 @@
 package ArrayBaby;
-
+//Remove all occurrences of a given element.
 public class removeOcc {
 
     static void remove(int[] a, int target) {
