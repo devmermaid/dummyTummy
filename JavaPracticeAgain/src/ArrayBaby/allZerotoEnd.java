@@ -10,7 +10,8 @@ public class allZerotoEnd
         int ind=0;
         for(int i=0;i<arr.length;i++)
         {
-            if(arr[i]!=0)
+            if(arr[i]!=0) //When you create an array with new, Java fills every slot with a default value for that type.
+                // here zeros where filled in all array as per length
             {
                 res[ind]=arr[i];
                 ind++;
